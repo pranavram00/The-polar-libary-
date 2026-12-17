@@ -1,0 +1,6 @@
+{
+  "name": "The Polar Librarian",
+  "description": "Offline-first question-answering assistant for polar field teams, grounded in treaties, safety manuals, station guidelines, and equipment documentation with page and passage citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
